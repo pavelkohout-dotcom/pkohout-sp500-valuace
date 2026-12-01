@@ -1,0 +1,16 @@
+{
+  "as_of": "2026-11-30",
+  "data_date": "2026-11-30",
+  "source": "FRED API",
+  "status": "OK",
+  "VRI": 1,
+  "new_signal": false,
+  "VIX": 21.96,
+  "threshold": 30.1215,
+  "last_signal": "2026-11-23",
+  "remaining_including_today": 56,
+  "window": 1260,
+  "quantile": 0.95,
+  "cooldown": 20,
+  "duration": 60
+}
