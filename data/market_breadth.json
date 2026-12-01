@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "series_id": "BREADTH_SMA200",
+  "method": "split_adjusted_close_strictly_above_sma200",
+  "date": "2026-11-30",
+  "value": 57.51503006012024,
+  "sp500": {
+    "total": 503,
+    "eligible": 499,
+    "above": 287,
+    "value": 57.51503006012024,
+    "missing": [
+      "FDXF",
+      "HONA",
+      "SNDK",
+      "VYLR"
+    ]
+  },
+  "nasdaq100": {
+    "total": 101,
+    "eligible": 98,
+    "above": 47,
+    "value": 47.95918367346939,
+    "missing": [
+      "HONA",
+      "SNDK",
+      "SPCX"
+    ]
+  },
+  "history": [
+    {
+      "date": "2026-11-30",
+      "value": 57.51503006012024,
+      "sp500": {
+        "total": 503,
+        "eligible": 499,
+        "above": 287,
+        "value": 57.51503006012024,
+        "missing": [
+          "FDXF",
+          "HONA",
+          "SNDK",
+          "VYLR"
+        ]
+      },
+      "nasdaq100": {
+        "total": 101,
+        "eligible": 98,
+        "above": 47,
+        "value": 47.95918367346939,
+        "missing": [
+          "HONA",
+          "SNDK",
+          "SPCX"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
+    "https://en.wikipedia.org/wiki/List_of_NASDAQ-100_companies",
+    "Yahoo Finance daily Close"
+  ]
+}
