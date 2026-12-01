@@ -1,0 +1,47 @@
+name: Update dashboard extra instruments
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '35 22 * * 1-5'
+    - cron: '20 12 * * 1-6'
+    - cron: '40 17 * * 1-5'
+permissions:
+  contents: write
+concurrency:
+  group: dashboard-extra-update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'pandas>=2.2,<3' 'numpy>=1.26,<3' 'exchange-calendars>=4.8,<5' 'yfinance>=0.2.65,<2' requests lxml
+      - name: Fetch WEI and credit spread
+        id: fred
+        continue-on-error: true
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python scripts/update_dashboard_extra.py --only fred --credit BAMLH0A0HYM2
+      - name: Fetch breadth after close or morning retry
+        id: breadth
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule != '40 17 * * 1-5'
+        continue-on-error: true
+        run: python scripts/update_dashboard_extra.py --only breadth
+      - name: Commit available new data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for file in data/wei.json data/credit_stress.json data/market_breadth.json; do
+            if test -f "$file"; then git add "$file"; fi
+          done
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Update additional market instruments'
+          git pull --rebase
+          git push
+      - name: Report incomplete update
+        if: steps.fred.outcome == 'failure' || steps.breadth.outcome == 'failure'
+        run: exit 1
