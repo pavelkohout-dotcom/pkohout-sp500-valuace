@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "series_id": "WEI",
-  "date": "2026-11-21",
-  "value": 3.36,
+  "date": "2026-11-28",
+  "value": 3.75,
   "history": [
     {
       "date": "2023-12-02",
@@ -622,11 +622,15 @@
     },
     {
       "date": "2026-11-14",
-      "value": 3.23
+      "value": 3.21
     },
     {
       "date": "2026-11-21",
-      "value": 3.36
+      "value": 3.52
+    },
+    {
+      "date": "2026-11-28",
+      "value": 3.75
     }
   ],
   "source": "https://fred.stlouisfed.org/series/WEI"
