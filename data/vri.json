@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-03",
   "data_date": "2026-12-03",
-  "source": "Cboe VIX daily close",
+  "source": "FRED API",
   "status": "OK",
   "VRI": 1,
   "new_signal": false,
