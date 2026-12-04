@@ -11,21 +11,20 @@
     "value": 61.56941649899397,
     "missing": [
       "AES",
+      "AZO",
       "TECH",
       "FDXF",
       "HONA",
-      "SNDK",
       "VYLR"
     ]
   },
   "nasdaq100": {
     "total": 101,
-    "eligible": 98,
+    "eligible": 99,
     "above": 48,
-    "value": 48.97959183673469,
+    "value": 48.484848484848484,
     "missing": [
       "HONA",
-      "SNDK",
       "SPCX"
     ]
   },
@@ -118,21 +117,20 @@
         "value": 61.56941649899397,
         "missing": [
           "AES",
+          "AZO",
           "TECH",
           "FDXF",
           "HONA",
-          "SNDK",
           "VYLR"
         ]
       },
       "nasdaq100": {
         "total": 101,
-        "eligible": 98,
+        "eligible": 99,
         "above": 48,
-        "value": 48.97959183673469,
+        "value": 48.484848484848484,
         "missing": [
           "HONA",
-          "SNDK",
           "SPCX"
         ]
       }
