@@ -3,12 +3,12 @@
   "metric": "sp500_eps_beat_rate",
   "provider": "FactSet Earnings Insight",
   "quarter": "2026-Q3",
-  "value": 84,
-  "reporting_percent": 93,
+  "value": 85,
+  "reporting_percent": 99,
   "reporting_relation": "eq",
-  "report_date": "2026-11-20",
-  "source": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf",
+  "report_date": "2026-12-04",
+  "source": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf",
   "source_page": 1,
-  "status": "partial",
-  "generated_utc": "2026-11-21T01:29:06+00:00"
+  "status": "near_complete",
+  "generated_utc": "2026-12-05T02:25:11+00:00"
 }
