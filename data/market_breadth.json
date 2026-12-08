@@ -2,13 +2,13 @@
   "schema_version": 1,
   "series_id": "BREADTH_SMA200",
   "method": "split_adjusted_close_strictly_above_sma200",
-  "date": "2026-12-07",
-  "value": 58.0,
+  "date": "2026-12-08",
+  "value": 57.2,
   "sp500": {
     "total": 503,
     "eligible": 500,
-    "above": 290,
-    "value": 58.0,
+    "above": 286,
+    "value": 57.2,
     "missing": [
       "FDXF",
       "HONA",
@@ -17,10 +17,11 @@
   },
   "nasdaq100": {
     "total": 101,
-    "eligible": 99,
-    "above": 46,
-    "value": 46.464646464646464,
+    "eligible": 98,
+    "above": 47,
+    "value": 47.95918367346939,
     "missing": [
+      "ASML",
       "HONA",
       "SPCX"
     ]
@@ -179,6 +180,32 @@
         "above": 46,
         "value": 46.464646464646464,
         "missing": [
+          "HONA",
+          "SPCX"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "value": 57.2,
+      "sp500": {
+        "total": 503,
+        "eligible": 500,
+        "above": 286,
+        "value": 57.2,
+        "missing": [
+          "FDXF",
+          "HONA",
+          "VYLR"
+        ]
+      },
+      "nasdaq100": {
+        "total": 101,
+        "eligible": 98,
+        "above": 47,
+        "value": 47.95918367346939,
+        "missing": [
+          "ASML",
           "HONA",
           "SPCX"
         ]
