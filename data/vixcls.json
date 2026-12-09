@@ -1,10 +1,10 @@
 {
   "series_id": "VIXCLS",
-  "value": 23.26,
-  "date": "2026-12-07",
+  "value": 21.83,
+  "date": "2026-12-08",
   "source": "https://fred.stlouisfed.org/series/VIXCLS",
   "attribution": "CBOE, via Federal Reserve Bank of St. Louis (FRED)",
   "frequency": "Daily, Close",
   "units": "Index",
-  "generated_utc": "2026-12-08T20:24:39+00:00"
+  "generated_utc": "2026-12-09T20:55:07+00:00"
 }
