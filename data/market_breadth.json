@@ -17,11 +17,10 @@
   },
   "nasdaq100": {
     "total": 101,
-    "eligible": 98,
+    "eligible": 99,
     "above": 47,
-    "value": 47.95918367346939,
+    "value": 47.474747474747474,
     "missing": [
-      "ASML",
       "HONA",
       "SPCX"
     ]
@@ -201,11 +200,10 @@
       },
       "nasdaq100": {
         "total": 101,
-        "eligible": 98,
+        "eligible": 99,
         "above": 47,
-        "value": 47.95918367346939,
+        "value": 47.474747474747474,
         "missing": [
-          "ASML",
           "HONA",
           "SPCX"
         ]
