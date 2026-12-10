@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
   "status": "ok",
-  "generated_utc": "2026-12-10T10:38:36Z",
+  "generated_utc": "2026-12-10T21:13:11Z",
   "series_name": "S&P 500 / Foreign-adjusted MZM proxy index",
   "history_start": "1959-01-31",
   "history_end": "2026-10-31",
@@ -11,19 +11,19 @@
     "formula": "100 * raw_ratio / 0.15"
   },
   "averages": {
-    "five_year": 111.195256,
-    "ten_year": 100.811345,
-    "full_history": 109.854091
+    "five_year": 111.218108,
+    "ten_year": 100.822675,
+    "full_history": 109.855748
   },
-  "five_year_monthly_average": 111.195256,
+  "five_year_monthly_average": 111.218108,
   "current_snapshot_appended_to_chart": true,
   "current_snapshot": {
-    "sp500_date": "2026-12-09",
-    "sp500": 7258.069824,
+    "sp500_date": "2026-12-10",
+    "sp500": 7046.569824,
     "foreign_adjusted_mzm_date": "2026-10-31",
-    "foreign_adjusted_mzm": 35778.207748,
-    "raw_ratio": 0.202862868,
-    "index": 135.241912,
+    "foreign_adjusted_mzm": 35746.843875,
+    "raw_ratio": 0.197124251,
+    "index": 131.416167,
     "mixed_vintage": true
   },
   "history": [
@@ -6126,7 +6126,7 @@
     {
       "date": "2022-07-31",
       "sp500": 4130.29,
-      "foreign_adjusted_mzm": 31757.148467,
+      "foreign_adjusted_mzm": 31757.148256,
       "raw_ratio": 0.130058592,
       "index": 86.705728,
       "kind": "matched_monthly"
@@ -6134,16 +6134,16 @@
     {
       "date": "2022-08-31",
       "sp500": 3955.0,
-      "foreign_adjusted_mzm": 31646.789479,
+      "foreign_adjusted_mzm": 31646.789268,
       "raw_ratio": 0.124973183,
-      "index": 83.315455,
+      "index": 83.315456,
       "kind": "matched_monthly"
     },
     {
       "date": "2022-09-30",
       "sp500": 3585.62,
-      "foreign_adjusted_mzm": 31467.650418,
-      "raw_ratio": 0.113946226,
+      "foreign_adjusted_mzm": 31467.650208,
+      "raw_ratio": 0.113946227,
       "index": 75.964151,
       "kind": "matched_monthly"
     },
@@ -6174,15 +6174,15 @@
     {
       "date": "2023-01-31",
       "sp500": 4076.6,
-      "foreign_adjusted_mzm": 31478.462076,
-      "raw_ratio": 0.129504421,
+      "foreign_adjusted_mzm": 31478.46189,
+      "raw_ratio": 0.129504422,
       "index": 86.336281,
       "kind": "matched_monthly"
     },
     {
       "date": "2023-02-28",
       "sp500": 3970.15,
-      "foreign_adjusted_mzm": 31149.222315,
+      "foreign_adjusted_mzm": 31149.222132,
       "raw_ratio": 0.127455831,
       "index": 84.970554,
       "kind": "matched_monthly"
@@ -6190,23 +6190,23 @@
     {
       "date": "2023-03-31",
       "sp500": 4109.31,
-      "foreign_adjusted_mzm": 30841.207131,
+      "foreign_adjusted_mzm": 30841.206949,
       "raw_ratio": 0.133240894,
-      "index": 88.827262,
+      "index": 88.827263,
       "kind": "matched_monthly"
     },
     {
       "date": "2023-04-30",
       "sp500": 4169.48,
-      "foreign_adjusted_mzm": 30676.840861,
-      "raw_ratio": 0.135916212,
+      "foreign_adjusted_mzm": 30676.840692,
+      "raw_ratio": 0.135916213,
       "index": 90.610808,
       "kind": "matched_monthly"
     },
     {
       "date": "2023-05-31",
       "sp500": 4179.83,
-      "foreign_adjusted_mzm": 30305.219329,
+      "foreign_adjusted_mzm": 30305.219162,
       "raw_ratio": 0.137924427,
       "index": 91.949618,
       "kind": "matched_monthly"
@@ -6214,8 +6214,8 @@
     {
       "date": "2023-06-30",
       "sp500": 4450.38,
-      "foreign_adjusted_mzm": 30210.954355,
-      "raw_ratio": 0.147310143,
+      "foreign_adjusted_mzm": 30210.954188,
+      "raw_ratio": 0.147310144,
       "index": 98.206762,
       "kind": "matched_monthly"
     },
@@ -6270,73 +6270,73 @@
     {
       "date": "2024-01-31",
       "sp500": 4845.65,
-      "foreign_adjusted_mzm": 30535.105344,
-      "raw_ratio": 0.158691118,
+      "foreign_adjusted_mzm": 30535.105197,
+      "raw_ratio": 0.158691119,
       "index": 105.794079,
       "kind": "matched_monthly"
     },
     {
       "date": "2024-02-29",
       "sp500": 5096.27,
-      "foreign_adjusted_mzm": 30430.448366,
-      "raw_ratio": 0.167472721,
+      "foreign_adjusted_mzm": 30430.448219,
+      "raw_ratio": 0.167472722,
       "index": 111.648481,
       "kind": "matched_monthly"
     },
     {
       "date": "2024-03-31",
       "sp500": 5254.35,
-      "foreign_adjusted_mzm": 30706.930234,
-      "raw_ratio": 0.171112839,
+      "foreign_adjusted_mzm": 30706.930087,
+      "raw_ratio": 0.17111284,
       "index": 114.075226,
       "kind": "matched_monthly"
     },
     {
       "date": "2024-04-30",
       "sp500": 5035.69,
-      "foreign_adjusted_mzm": 30836.569832,
-      "raw_ratio": 0.163302534,
-      "index": 108.868356,
+      "foreign_adjusted_mzm": 30836.569686,
+      "raw_ratio": 0.163302535,
+      "index": 108.868357,
       "kind": "matched_monthly"
     },
     {
       "date": "2024-05-31",
       "sp500": 5277.51,
-      "foreign_adjusted_mzm": 30599.269581,
-      "raw_ratio": 0.172471764,
-      "index": 114.981176,
+      "foreign_adjusted_mzm": 30599.269436,
+      "raw_ratio": 0.172471765,
+      "index": 114.981177,
       "kind": "matched_monthly"
     },
     {
       "date": "2024-06-30",
       "sp500": 5460.48,
-      "foreign_adjusted_mzm": 30671.582199,
-      "raw_ratio": 0.178030594,
+      "foreign_adjusted_mzm": 30671.582054,
+      "raw_ratio": 0.178030595,
       "index": 118.687063,
       "kind": "matched_monthly"
     },
     {
       "date": "2024-07-31",
       "sp500": 5522.3,
-      "foreign_adjusted_mzm": 30986.077298,
-      "raw_ratio": 0.178218751,
+      "foreign_adjusted_mzm": 30986.077161,
+      "raw_ratio": 0.178218752,
       "index": 118.812501,
       "kind": "matched_monthly"
     },
     {
       "date": "2024-08-31",
       "sp500": 5648.4,
-      "foreign_adjusted_mzm": 31045.684334,
-      "raw_ratio": 0.181938331,
+      "foreign_adjusted_mzm": 31045.684197,
+      "raw_ratio": 0.181938332,
       "index": 121.292221,
       "kind": "matched_monthly"
     },
     {
       "date": "2024-09-30",
       "sp500": 5762.48,
-      "foreign_adjusted_mzm": 31114.421551,
+      "foreign_adjusted_mzm": 31114.421413,
       "raw_ratio": 0.185202865,
-      "index": 123.468576,
+      "index": 123.468577,
       "kind": "matched_monthly"
     },
     {
@@ -6390,47 +6390,47 @@
     {
       "date": "2025-04-30",
       "sp500": 5569.06,
-      "foreign_adjusted_mzm": 32816.885519,
-      "raw_ratio": 0.169701052,
-      "index": 113.134035,
+      "foreign_adjusted_mzm": 32816.751507,
+      "raw_ratio": 0.169701745,
+      "index": 113.134497,
       "kind": "matched_monthly"
     },
     {
       "date": "2025-05-31",
       "sp500": 5911.69,
-      "foreign_adjusted_mzm": 32579.681204,
-      "raw_ratio": 0.18145328,
-      "index": 120.968853,
+      "foreign_adjusted_mzm": 32579.548161,
+      "raw_ratio": 0.181454021,
+      "index": 120.969347,
       "kind": "matched_monthly"
     },
     {
       "date": "2025-06-30",
       "sp500": 6204.95,
-      "foreign_adjusted_mzm": 32734.49926,
-      "raw_ratio": 0.189553839,
-      "index": 126.369226,
+      "foreign_adjusted_mzm": 32734.365585,
+      "raw_ratio": 0.189554613,
+      "index": 126.369742,
       "kind": "matched_monthly"
     },
     {
       "date": "2025-07-31",
       "sp500": 6339.39,
-      "foreign_adjusted_mzm": 33153.340419,
-      "raw_ratio": 0.191214216,
-      "index": 127.476144,
+      "foreign_adjusted_mzm": 33153.340292,
+      "raw_ratio": 0.191214217,
+      "index": 127.476145,
       "kind": "matched_monthly"
     },
     {
       "date": "2025-08-31",
       "sp500": 6460.26,
-      "foreign_adjusted_mzm": 33188.714108,
-      "raw_ratio": 0.194652314,
-      "index": 129.768209,
+      "foreign_adjusted_mzm": 33188.713981,
+      "raw_ratio": 0.194652315,
+      "index": 129.76821,
       "kind": "matched_monthly"
     },
     {
       "date": "2025-09-30",
       "sp500": 6688.46,
-      "foreign_adjusted_mzm": 33259.5925,
+      "foreign_adjusted_mzm": 33259.592373,
       "raw_ratio": 0.201098676,
       "index": 134.065784,
       "kind": "matched_monthly"
@@ -6438,105 +6438,105 @@
     {
       "date": "2025-10-31",
       "sp500": 6840.2,
-      "foreign_adjusted_mzm": 34014.750227,
-      "raw_ratio": 0.201095112,
-      "index": 134.063408,
+      "foreign_adjusted_mzm": 34014.027791,
+      "raw_ratio": 0.201099383,
+      "index": 134.066255,
       "kind": "matched_monthly"
     },
     {
       "date": "2025-11-30",
       "sp500": 6849.09,
-      "foreign_adjusted_mzm": 34132.780168,
-      "raw_ratio": 0.200660185,
-      "index": 133.773457,
+      "foreign_adjusted_mzm": 34132.055225,
+      "raw_ratio": 0.200664447,
+      "index": 133.776298,
       "kind": "matched_monthly"
     },
     {
       "date": "2025-12-31",
       "sp500": 6845.5,
-      "foreign_adjusted_mzm": 34431.53524,
-      "raw_ratio": 0.198814835,
-      "index": 132.543223,
+      "foreign_adjusted_mzm": 34430.803952,
+      "raw_ratio": 0.198819058,
+      "index": 132.546039,
       "kind": "matched_monthly"
     },
     {
       "date": "2026-01-31",
       "sp500": 6939.03,
-      "foreign_adjusted_mzm": 34401.566162,
-      "raw_ratio": 0.201706805,
-      "index": 134.471203,
+      "foreign_adjusted_mzm": 34421.490397,
+      "raw_ratio": 0.201590051,
+      "index": 134.393367,
       "kind": "matched_monthly"
     },
     {
       "date": "2026-02-28",
       "sp500": 6878.88,
-      "foreign_adjusted_mzm": 34464.911229,
-      "raw_ratio": 0.199590823,
-      "index": 133.060549,
+      "foreign_adjusted_mzm": 34484.872152,
+      "raw_ratio": 0.199475294,
+      "index": 132.983529,
       "kind": "matched_monthly"
     },
     {
       "date": "2026-03-31",
       "sp500": 6528.52,
-      "foreign_adjusted_mzm": 34804.671136,
-      "raw_ratio": 0.187575971,
-      "index": 125.050648,
+      "foreign_adjusted_mzm": 34824.828837,
+      "raw_ratio": 0.187467397,
+      "index": 124.978264,
       "kind": "matched_monthly"
     },
     {
       "date": "2026-04-30",
       "sp500": 7209.01,
-      "foreign_adjusted_mzm": 35166.716965,
-      "raw_ratio": 0.204995252,
-      "index": 136.663501,
+      "foreign_adjusted_mzm": 35078.673163,
+      "raw_ratio": 0.205509768,
+      "index": 137.006512,
       "kind": "matched_monthly"
     },
     {
       "date": "2026-05-31",
       "sp500": 7580.06,
-      "foreign_adjusted_mzm": 35157.146032,
-      "raw_ratio": 0.2156051,
-      "index": 143.736734,
+      "foreign_adjusted_mzm": 35069.126193,
+      "raw_ratio": 0.216146247,
+      "index": 144.097498,
       "kind": "matched_monthly"
     },
     {
       "date": "2026-06-30",
       "sp500": 7499.36,
-      "foreign_adjusted_mzm": 35321.162964,
-      "raw_ratio": 0.21231917,
-      "index": 141.546113,
+      "foreign_adjusted_mzm": 35232.73249,
+      "raw_ratio": 0.212852069,
+      "index": 141.901379,
       "kind": "matched_monthly"
     },
     {
       "date": "2026-07-31",
       "sp500": 7489.72,
-      "foreign_adjusted_mzm": 35392.617183,
-      "raw_ratio": 0.211618145,
-      "index": 141.078763,
+      "foreign_adjusted_mzm": 35360.797021,
+      "raw_ratio": 0.211808574,
+      "index": 141.205716,
       "kind": "matched_monthly"
     },
     {
       "date": "2026-08-31",
       "sp500": 7686.14,
-      "foreign_adjusted_mzm": 35521.234777,
-      "raw_ratio": 0.216381555,
-      "index": 144.25437,
+      "foreign_adjusted_mzm": 35489.566815,
+      "raw_ratio": 0.216574636,
+      "index": 144.38309,
       "kind": "matched_monthly"
     },
     {
       "date": "2026-09-30",
       "sp500": 7651.54,
-      "foreign_adjusted_mzm": 35625.335052,
-      "raw_ratio": 0.21477805,
-      "index": 143.185367,
+      "foreign_adjusted_mzm": 35593.790277,
+      "raw_ratio": 0.214968396,
+      "index": 143.312264,
       "kind": "matched_monthly"
     },
     {
       "date": "2026-10-31",
       "sp500": 7580.07,
-      "foreign_adjusted_mzm": 35778.207748,
-      "raw_ratio": 0.211862764,
-      "index": 141.241843,
+      "foreign_adjusted_mzm": 35746.843875,
+      "raw_ratio": 0.21204865,
+      "index": 141.365767,
       "kind": "matched_monthly"
     }
   ],
@@ -12640,7 +12640,7 @@
     {
       "date": "2022-07-31",
       "sp500": 4130.29,
-      "foreign_adjusted_mzm": 31757.148467,
+      "foreign_adjusted_mzm": 31757.148256,
       "raw_ratio": 0.130058592,
       "index": 86.705728,
       "kind": "matched_monthly"
@@ -12648,16 +12648,16 @@
     {
       "date": "2022-08-31",
       "sp500": 3955.0,
-      "foreign_adjusted_mzm": 31646.789479,
+      "foreign_adjusted_mzm": 31646.789268,
       "raw_ratio": 0.124973183,
-      "index": 83.315455,
+      "index": 83.315456,
       "kind": "matched_monthly"
     },
     {
       "date": "2022-09-30",
       "sp500": 3585.62,
-      "foreign_adjusted_mzm": 31467.650418,
-      "raw_ratio": 0.113946226,
+      "foreign_adjusted_mzm": 31467.650208,
+      "raw_ratio": 0.113946227,
       "index": 75.964151,
       "kind": "matched_monthly"
     },
@@ -12688,15 +12688,15 @@
     {
       "date": "2023-01-31",
       "sp500": 4076.6,
-      "foreign_adjusted_mzm": 31478.462076,
-      "raw_ratio": 0.129504421,
+      "foreign_adjusted_mzm": 31478.46189,
+      "raw_ratio": 0.129504422,
       "index": 86.336281,
       "kind": "matched_monthly"
     },
     {
       "date": "2023-02-28",
       "sp500": 3970.15,
-      "foreign_adjusted_mzm": 31149.222315,
+      "foreign_adjusted_mzm": 31149.222132,
       "raw_ratio": 0.127455831,
       "index": 84.970554,
       "kind": "matched_monthly"
@@ -12704,23 +12704,23 @@
     {
       "date": "2023-03-31",
       "sp500": 4109.31,
-      "foreign_adjusted_mzm": 30841.207131,
+      "foreign_adjusted_mzm": 30841.206949,
       "raw_ratio": 0.133240894,
-      "index": 88.827262,
+      "index": 88.827263,
       "kind": "matched_monthly"
     },
     {
       "date": "2023-04-30",
       "sp500": 4169.48,
-      "foreign_adjusted_mzm": 30676.840861,
-      "raw_ratio": 0.135916212,
+      "foreign_adjusted_mzm": 30676.840692,
+      "raw_ratio": 0.135916213,
       "index": 90.610808,
       "kind": "matched_monthly"
     },
     {
       "date": "2023-05-31",
       "sp500": 4179.83,
-      "foreign_adjusted_mzm": 30305.219329,
+      "foreign_adjusted_mzm": 30305.219162,
       "raw_ratio": 0.137924427,
       "index": 91.949618,
       "kind": "matched_monthly"
@@ -12728,8 +12728,8 @@
     {
       "date": "2023-06-30",
       "sp500": 4450.38,
-      "foreign_adjusted_mzm": 30210.954355,
-      "raw_ratio": 0.147310143,
+      "foreign_adjusted_mzm": 30210.954188,
+      "raw_ratio": 0.147310144,
       "index": 98.206762,
       "kind": "matched_monthly"
     },
@@ -12784,73 +12784,73 @@
     {
       "date": "2024-01-31",
       "sp500": 4845.65,
-      "foreign_adjusted_mzm": 30535.105344,
-      "raw_ratio": 0.158691118,
+      "foreign_adjusted_mzm": 30535.105197,
+      "raw_ratio": 0.158691119,
       "index": 105.794079,
       "kind": "matched_monthly"
     },
     {
       "date": "2024-02-29",
       "sp500": 5096.27,
-      "foreign_adjusted_mzm": 30430.448366,
-      "raw_ratio": 0.167472721,
+      "foreign_adjusted_mzm": 30430.448219,
+      "raw_ratio": 0.167472722,
       "index": 111.648481,
       "kind": "matched_monthly"
     },
     {
       "date": "2024-03-31",
       "sp500": 5254.35,
-      "foreign_adjusted_mzm": 30706.930234,
-      "raw_ratio": 0.171112839,
+      "foreign_adjusted_mzm": 30706.930087,
+      "raw_ratio": 0.17111284,
       "index": 114.075226,
       "kind": "matched_monthly"
     },
     {
       "date": "2024-04-30",
       "sp500": 5035.69,
-      "foreign_adjusted_mzm": 30836.569832,
-      "raw_ratio": 0.163302534,
-      "index": 108.868356,
+      "foreign_adjusted_mzm": 30836.569686,
+      "raw_ratio": 0.163302535,
+      "index": 108.868357,
       "kind": "matched_monthly"
     },
     {
       "date": "2024-05-31",
       "sp500": 5277.51,
-      "foreign_adjusted_mzm": 30599.269581,
-      "raw_ratio": 0.172471764,
-      "index": 114.981176,
+      "foreign_adjusted_mzm": 30599.269436,
+      "raw_ratio": 0.172471765,
+      "index": 114.981177,
       "kind": "matched_monthly"
     },
     {
       "date": "2024-06-30",
       "sp500": 5460.48,
-      "foreign_adjusted_mzm": 30671.582199,
-      "raw_ratio": 0.178030594,
+      "foreign_adjusted_mzm": 30671.582054,
+      "raw_ratio": 0.178030595,
       "index": 118.687063,
       "kind": "matched_monthly"
     },
     {
       "date": "2024-07-31",
       "sp500": 5522.3,
-      "foreign_adjusted_mzm": 30986.077298,
-      "raw_ratio": 0.178218751,
+      "foreign_adjusted_mzm": 30986.077161,
+      "raw_ratio": 0.178218752,
       "index": 118.812501,
       "kind": "matched_monthly"
     },
     {
       "date": "2024-08-31",
       "sp500": 5648.4,
-      "foreign_adjusted_mzm": 31045.684334,
-      "raw_ratio": 0.181938331,
+      "foreign_adjusted_mzm": 31045.684197,
+      "raw_ratio": 0.181938332,
       "index": 121.292221,
       "kind": "matched_monthly"
     },
     {
       "date": "2024-09-30",
       "sp500": 5762.48,
-      "foreign_adjusted_mzm": 31114.421551,
+      "foreign_adjusted_mzm": 31114.421413,
       "raw_ratio": 0.185202865,
-      "index": 123.468576,
+      "index": 123.468577,
       "kind": "matched_monthly"
     },
     {
@@ -12904,47 +12904,47 @@
     {
       "date": "2025-04-30",
       "sp500": 5569.06,
-      "foreign_adjusted_mzm": 32816.885519,
-      "raw_ratio": 0.169701052,
-      "index": 113.134035,
+      "foreign_adjusted_mzm": 32816.751507,
+      "raw_ratio": 0.169701745,
+      "index": 113.134497,
       "kind": "matched_monthly"
     },
     {
       "date": "2025-05-31",
       "sp500": 5911.69,
-      "foreign_adjusted_mzm": 32579.681204,
-      "raw_ratio": 0.18145328,
-      "index": 120.968853,
+      "foreign_adjusted_mzm": 32579.548161,
+      "raw_ratio": 0.181454021,
+      "index": 120.969347,
       "kind": "matched_monthly"
     },
     {
       "date": "2025-06-30",
       "sp500": 6204.95,
-      "foreign_adjusted_mzm": 32734.49926,
-      "raw_ratio": 0.189553839,
-      "index": 126.369226,
+      "foreign_adjusted_mzm": 32734.365585,
+      "raw_ratio": 0.189554613,
+      "index": 126.369742,
       "kind": "matched_monthly"
     },
     {
       "date": "2025-07-31",
       "sp500": 6339.39,
-      "foreign_adjusted_mzm": 33153.340419,
-      "raw_ratio": 0.191214216,
-      "index": 127.476144,
+      "foreign_adjusted_mzm": 33153.340292,
+      "raw_ratio": 0.191214217,
+      "index": 127.476145,
       "kind": "matched_monthly"
     },
     {
       "date": "2025-08-31",
       "sp500": 6460.26,
-      "foreign_adjusted_mzm": 33188.714108,
-      "raw_ratio": 0.194652314,
-      "index": 129.768209,
+      "foreign_adjusted_mzm": 33188.713981,
+      "raw_ratio": 0.194652315,
+      "index": 129.76821,
       "kind": "matched_monthly"
     },
     {
       "date": "2025-09-30",
       "sp500": 6688.46,
-      "foreign_adjusted_mzm": 33259.5925,
+      "foreign_adjusted_mzm": 33259.592373,
       "raw_ratio": 0.201098676,
       "index": 134.065784,
       "kind": "matched_monthly"
@@ -12952,114 +12952,114 @@
     {
       "date": "2025-10-31",
       "sp500": 6840.2,
-      "foreign_adjusted_mzm": 34014.750227,
-      "raw_ratio": 0.201095112,
-      "index": 134.063408,
+      "foreign_adjusted_mzm": 34014.027791,
+      "raw_ratio": 0.201099383,
+      "index": 134.066255,
       "kind": "matched_monthly"
     },
     {
       "date": "2025-11-30",
       "sp500": 6849.09,
-      "foreign_adjusted_mzm": 34132.780168,
-      "raw_ratio": 0.200660185,
-      "index": 133.773457,
+      "foreign_adjusted_mzm": 34132.055225,
+      "raw_ratio": 0.200664447,
+      "index": 133.776298,
       "kind": "matched_monthly"
     },
     {
       "date": "2025-12-31",
       "sp500": 6845.5,
-      "foreign_adjusted_mzm": 34431.53524,
-      "raw_ratio": 0.198814835,
-      "index": 132.543223,
+      "foreign_adjusted_mzm": 34430.803952,
+      "raw_ratio": 0.198819058,
+      "index": 132.546039,
       "kind": "matched_monthly"
     },
     {
       "date": "2026-01-31",
       "sp500": 6939.03,
-      "foreign_adjusted_mzm": 34401.566162,
-      "raw_ratio": 0.201706805,
-      "index": 134.471203,
+      "foreign_adjusted_mzm": 34421.490397,
+      "raw_ratio": 0.201590051,
+      "index": 134.393367,
       "kind": "matched_monthly"
     },
     {
       "date": "2026-02-28",
       "sp500": 6878.88,
-      "foreign_adjusted_mzm": 34464.911229,
-      "raw_ratio": 0.199590823,
-      "index": 133.060549,
+      "foreign_adjusted_mzm": 34484.872152,
+      "raw_ratio": 0.199475294,
+      "index": 132.983529,
       "kind": "matched_monthly"
     },
     {
       "date": "2026-03-31",
       "sp500": 6528.52,
-      "foreign_adjusted_mzm": 34804.671136,
-      "raw_ratio": 0.187575971,
-      "index": 125.050648,
+      "foreign_adjusted_mzm": 34824.828837,
+      "raw_ratio": 0.187467397,
+      "index": 124.978264,
       "kind": "matched_monthly"
     },
     {
       "date": "2026-04-30",
       "sp500": 7209.01,
-      "foreign_adjusted_mzm": 35166.716965,
-      "raw_ratio": 0.204995252,
-      "index": 136.663501,
+      "foreign_adjusted_mzm": 35078.673163,
+      "raw_ratio": 0.205509768,
+      "index": 137.006512,
       "kind": "matched_monthly"
     },
     {
       "date": "2026-05-31",
       "sp500": 7580.06,
-      "foreign_adjusted_mzm": 35157.146032,
-      "raw_ratio": 0.2156051,
-      "index": 143.736734,
+      "foreign_adjusted_mzm": 35069.126193,
+      "raw_ratio": 0.216146247,
+      "index": 144.097498,
       "kind": "matched_monthly"
     },
     {
       "date": "2026-06-30",
       "sp500": 7499.36,
-      "foreign_adjusted_mzm": 35321.162964,
-      "raw_ratio": 0.21231917,
-      "index": 141.546113,
+      "foreign_adjusted_mzm": 35232.73249,
+      "raw_ratio": 0.212852069,
+      "index": 141.901379,
       "kind": "matched_monthly"
     },
     {
       "date": "2026-07-31",
       "sp500": 7489.72,
-      "foreign_adjusted_mzm": 35392.617183,
-      "raw_ratio": 0.211618145,
-      "index": 141.078763,
+      "foreign_adjusted_mzm": 35360.797021,
+      "raw_ratio": 0.211808574,
+      "index": 141.205716,
       "kind": "matched_monthly"
     },
     {
       "date": "2026-08-31",
       "sp500": 7686.14,
-      "foreign_adjusted_mzm": 35521.234777,
-      "raw_ratio": 0.216381555,
-      "index": 144.25437,
+      "foreign_adjusted_mzm": 35489.566815,
+      "raw_ratio": 0.216574636,
+      "index": 144.38309,
       "kind": "matched_monthly"
     },
     {
       "date": "2026-09-30",
       "sp500": 7651.54,
-      "foreign_adjusted_mzm": 35625.335052,
-      "raw_ratio": 0.21477805,
-      "index": 143.185367,
+      "foreign_adjusted_mzm": 35593.790277,
+      "raw_ratio": 0.214968396,
+      "index": 143.312264,
       "kind": "matched_monthly"
     },
     {
       "date": "2026-10-31",
       "sp500": 7580.07,
-      "foreign_adjusted_mzm": 35778.207748,
-      "raw_ratio": 0.211862764,
-      "index": 141.241843,
+      "foreign_adjusted_mzm": 35746.843875,
+      "raw_ratio": 0.21204865,
+      "index": 141.365767,
       "kind": "matched_monthly"
     },
     {
-      "date": "2026-12-09",
-      "sp500": 7258.069824,
+      "date": "2026-12-10",
+      "sp500": 7046.569824,
       "foreign_adjusted_mzm_date": "2026-10-31",
-      "foreign_adjusted_mzm": 35778.207748,
-      "raw_ratio": 0.202862868,
-      "index": 135.241912,
+      "foreign_adjusted_mzm": 35746.843875,
+      "raw_ratio": 0.197124251,
+      "index": 131.416167,
       "kind": "current_snapshot"
     }
   ],
