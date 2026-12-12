@@ -4,7 +4,7 @@
   "quarter": "2026-Q3",
   "window_start": "2026-10-01",
   "window_end": "2026-12-12",
-  "generated_utc": "2026-12-12T12:27:44+00:00",
+  "generated_utc": "2026-12-12T23:19:48+00:00",
   "status": "partial",
   "provider": "Yahoo Finance",
   "universe_source": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
