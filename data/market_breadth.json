@@ -3,13 +3,14 @@
   "series_id": "BREADTH_SMA200",
   "method": "split_adjusted_close_strictly_above_sma200",
   "date": "2026-12-11",
-  "value": 48.8,
+  "value": 48.69739478957916,
   "sp500": {
     "total": 503,
-    "eligible": 500,
-    "above": 244,
-    "value": 48.8,
+    "eligible": 499,
+    "above": 243,
+    "value": 48.69739478957916,
     "missing": [
+      "ARES",
       "FDXF",
       "HONA",
       "VYLR"
@@ -261,13 +262,14 @@
     },
     {
       "date": "2026-12-11",
-      "value": 48.8,
+      "value": 48.69739478957916,
       "sp500": {
         "total": 503,
-        "eligible": 500,
-        "above": 244,
-        "value": 48.8,
+        "eligible": 499,
+        "above": 243,
+        "value": 48.69739478957916,
         "missing": [
+          "ARES",
           "FDXF",
           "HONA",
           "VYLR"
