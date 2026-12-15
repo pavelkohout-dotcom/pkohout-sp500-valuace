@@ -2,13 +2,13 @@
   "schema_version": 1,
   "series_id": "VIX",
   "symbol": "^VIX",
-  "value": 24.39,
+  "value": 24.62,
   "date": "2026-12-15",
-  "quote_time": "2026-12-15T20:17:01+00:00",
+  "quote_time": "2026-12-15T20:47:16+00:00",
   "source": "https://finance.yahoo.com/quote/%5EVIX/",
   "provider": "Yahoo Finance",
   "frequency": "intraday",
   "delay_minutes": 15,
   "fetch_status": "ok",
-  "checked_at": "2026-12-15T20:32:23+00:00"
+  "checked_at": "2026-12-15T21:02:24+00:00"
 }
