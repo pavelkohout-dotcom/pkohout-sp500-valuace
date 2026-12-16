@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "series_id": "BAMLH0A0HYM2",
-  "date": "2026-12-11",
-  "value": 3.8,
+  "date": "2026-12-14",
+  "value": 3.85,
   "history": [
     {
       "date": "2023-12-04",
@@ -3175,6 +3175,10 @@
     {
       "date": "2026-12-11",
       "value": 3.8
+    },
+    {
+      "date": "2026-12-14",
+      "value": 3.85
     }
   ],
   "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
