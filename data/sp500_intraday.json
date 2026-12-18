@@ -4,11 +4,11 @@
   "symbol": "^GSPC",
   "value": 7301.33,
   "date": "2026-12-18",
-  "quote_time": "2026-12-18T21:20:01+00:00",
+  "quote_time": "2026-12-18T21:40:32+00:00",
   "source": "https://finance.yahoo.com/quote/%5EGSPC/",
   "provider": "Yahoo Finance",
   "frequency": "intraday",
   "delay_minutes": null,
   "fetch_status": "ok",
-  "checked_at": "2026-12-18T21:30:34+00:00"
+  "checked_at": "2026-12-18T22:00:36+00:00"
 }
