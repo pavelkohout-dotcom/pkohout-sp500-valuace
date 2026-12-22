@@ -1,10 +1,10 @@
 {
   "series_id": "T10Y2Y",
-  "value": 0.17,
-  "date": "2026-12-18",
+  "value": 0.16,
+  "date": "2026-12-21",
   "source": "https://fred.stlouisfed.org/series/T10Y2Y",
   "attribution": "Federal Reserve Bank of St. Louis (FRED)",
   "frequency": "Daily",
   "units": "Percent",
-  "generated_utc": "2026-12-19T02:15:45+00:00"
+  "generated_utc": "2026-12-22T03:57:01+00:00"
 }
