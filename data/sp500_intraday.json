@@ -2,13 +2,13 @@
   "schema_version": 1,
   "series_id": "SP500",
   "symbol": "^GSPC",
-  "value": 7318.07,
-  "date": "2026-12-22",
-  "quote_time": "2026-12-22T21:20:01+00:00",
+  "value": 7320.94,
+  "date": "2026-12-23",
+  "quote_time": "2026-12-23T14:30:05+00:00",
   "source": "https://finance.yahoo.com/quote/%5EGSPC/",
   "provider": "Yahoo Finance",
   "frequency": "intraday",
   "delay_minutes": null,
   "fetch_status": "ok",
-  "checked_at": "2026-12-22T21:31:24+00:00"
+  "checked_at": "2026-12-23T14:30:10+00:00"
 }
