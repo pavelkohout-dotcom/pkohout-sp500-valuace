@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "date": "2026-10-01",
-  "base_date": "2025-10-01",
-  "pce_index": 132.703,
-  "pce_index_year_ago": 127.79,
-  "inflation_yoy": 3.844588778464675,
+  "date": "2026-11-01",
+  "base_date": "2025-11-01",
+  "pce_index": 132.847,
+  "pce_index_year_ago": 128.045,
+  "inflation_yoy": 3.750244054824492,
   "fedfunds": 3.88,
-  "taylor_rate": 6.766883167697012,
-  "value": -2.886883167697012,
+  "taylor_rate": 6.625366082236738,
+  "value": -2.745366082236738,
   "neutral_real_rate": 2,
   "inflation_target": 2,
   "output_gap_assumption": 0,
@@ -15,5 +15,5 @@
     "inflation": "https://fred.stlouisfed.org/series/PCEPI",
     "rate": "https://fred.stlouisfed.org/series/FEDFUNDS"
   },
-  "generated_utc": "2026-11-25T23:47:14+00:00"
+  "generated_utc": "2026-12-23T20:53:53+00:00"
 }
