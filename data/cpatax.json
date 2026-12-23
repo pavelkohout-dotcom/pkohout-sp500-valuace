@@ -4,9 +4,9 @@
   "series": "CPATAX",
   "source": "FRED / U.S. Bureau of Economic Analysis",
   "units": "Billions of USD, seasonally adjusted annual rate",
-  "generated_utc": "2026-11-25T17:56:23Z",
+  "generated_utc": "2026-12-23T14:50:56Z",
   "latest_observation_date": "2026-07-01",
-  "latest_observation_value": 4026.156,
+  "latest_observation_value": 4019.789,
   "data_status": "live_fred",
   "history": [
     {
@@ -1283,7 +1283,7 @@
     },
     {
       "date": "2026-07-01",
-      "value": 4026.156
+      "value": 4019.789
     }
   ]
 }
