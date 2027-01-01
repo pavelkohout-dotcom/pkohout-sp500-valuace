@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
   "status": "ok",
-  "generated_utc": "2026-12-31T20:25:10Z",
+  "generated_utc": "2027-01-01T01:30:31Z",
   "series_name": "S&P 500 / Foreign-adjusted MZM proxy index",
   "history_start": "1959-01-31",
   "history_end": "2026-11-30",
@@ -19,11 +19,11 @@
   "current_snapshot_appended_to_chart": true,
   "current_snapshot": {
     "sp500_date": "2026-12-31",
-    "sp500": 7261.430176,
+    "sp500": 7265.609863,
     "foreign_adjusted_mzm_date": "2026-11-30",
     "foreign_adjusted_mzm": 35930.219412,
-    "raw_ratio": 0.202098131,
-    "index": 134.732087,
+    "raw_ratio": 0.202214459,
+    "index": 134.809639,
     "mixed_vintage": true
   },
   "history": [
@@ -13071,11 +13071,11 @@
     },
     {
       "date": "2026-12-31",
-      "sp500": 7261.430176,
+      "sp500": 7265.609863,
       "foreign_adjusted_mzm_date": "2026-11-30",
       "foreign_adjusted_mzm": 35930.219412,
-      "raw_ratio": 0.202098131,
-      "index": 134.732087,
+      "raw_ratio": 0.202214459,
+      "index": 134.809639,
       "kind": "current_snapshot"
     }
   ],
