@@ -4,11 +4,11 @@
   "quarter": "2026-Q3",
   "window_start": "2026-10-01",
   "window_end": "2026-12-31",
-  "generated_utc": "2027-01-01T15:59:24+00:00",
+  "generated_utc": "2027-01-02T03:40:12+00:00",
   "status": "partial",
   "provider": "Yahoo Finance",
   "universe_source": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
-  "universe_asof": "2027-01-01",
+  "universe_asof": "2027-01-02",
   "universe_symbols": 503,
   "method": "first_regular_close_after_release_vs_previous_close",
   "counts": {
